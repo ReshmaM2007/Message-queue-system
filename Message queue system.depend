@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1749708733 source:c:\users\reshm\onedrive\documents\data structure\message queue system\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
